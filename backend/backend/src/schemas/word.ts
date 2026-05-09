@@ -1,0 +1,2 @@
+import { z } from 'zod';
+export const WordSchema = z.object({ term: z.string().min(1), translation: z.string().min(1), example: z.string(), audioUrl: z.string().url(), language: z.string(), proficiency: z.number().min(0).max(5) });
